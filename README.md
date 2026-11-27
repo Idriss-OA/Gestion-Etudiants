@@ -20,3 +20,10 @@ Application Python de gestion des etudiants et de leurs notes.
 ```bash
 python main.py
 ```
+## Auteur
+
+Projet réalisé dans le cadre du TP Git.
+
+## Version
+
+Version 2.0
